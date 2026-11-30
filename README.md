@@ -186,7 +186,7 @@ streamlit run streamlit/app.py
 Then open the local URL shown by Streamlit, usually:
 
 ```text
-http://localhost:8505
+[http://localhost:8505](https://9mtjokehpyq9cba562z4um.streamlit.app/)
 ```
 
 ## Implementation notes
