@@ -183,11 +183,7 @@ python -m unittest discover -s tests -p "test_*.py"
 streamlit run streamlit/app.py
 ```
 
-Then open the local URL shown by Streamlit, usually:
-
-```text
-[https://9mtjokehpyq9cba562z4um.streamlit.app/]
-```
+Then open the local URL shown by Streamlit
 
 ## Implementation notes
 
