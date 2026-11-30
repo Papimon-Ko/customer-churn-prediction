@@ -159,6 +159,8 @@ The current artifact uses permutation importance aligned with the saved model. O
 customer-churn-prediction/
 ├── data/
 │   └── Telco_Customer_Churn.csv
+├── notebooks/
+│   └── results_review.ipynb      # read-only review of current model results
 ├── src/
 │   └── churn_pipeline.py          # single source of truth for training/inference
 ├── scripts/
@@ -183,7 +185,9 @@ python -m unittest discover -s tests -p "test_*.py"
 streamlit run streamlit/app.py
 ```
 
-Then open the local URL shown by Streamlit
+To review the saved metrics and charts without retraining the model, open `notebooks/results_review.ipynb` in Jupyter or VS Code and run all cells. The notebook reads `models/metadata.json` and `models/churn_pipeline.joblib`; it is a results review, not a second training pipeline.
+
+Then open the local URL shown by Streamlit.
 
 ## Implementation notes
 
