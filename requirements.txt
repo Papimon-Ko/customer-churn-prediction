@@ -1,11 +1,6 @@
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-xgboost
-imblearn
-joblib
-shap
-streamlit
-imbalanced-learn
+pandas>=2.0,<3
+numpy>=1.24,<3
+scikit-learn>=1.3,<2
+imbalanced-learn>=0.11,<1
+joblib>=1.3,<2
+streamlit>=1.30,<2

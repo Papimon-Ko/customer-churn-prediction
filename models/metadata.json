@@ -1,0 +1,319 @@
+{
+  "version": "1.0.0",
+  "random_state": 42,
+  "rows_after_cleaning": 7032,
+  "train_rows": 5625,
+  "test_rows": 1407,
+  "target_rate": 0.26578498293515357,
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "numeric_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "best_model": "Gradient Boosting",
+  "cross_validation": {
+    "Logistic Regression": {
+      "cv_auc_mean": 0.8454266441001886,
+      "cv_auc_std": 0.005040729186826161
+    },
+    "Random Forest": {
+      "cv_auc_mean": 0.844400220266101,
+      "cv_auc_std": 0.00714444598593637
+    },
+    "Gradient Boosting": {
+      "cv_auc_mean": 0.8462562860867946,
+      "cv_auc_std": 0.007322091110658377
+    }
+  },
+  "threshold_selection": "out_of_fold_training_probabilities",
+  "threshold": 0.13,
+  "thresholds": {
+    "business": 0.13,
+    "balanced": 0.4590421591110433
+  },
+  "default_app_policy": "balanced",
+  "test_metrics": {
+    "test_auc": 0.8344135506882503,
+    "average_precision": 0.6396842566826852,
+    "business_threshold": {
+      "test_auc": 0.8344135506882503,
+      "average_precision": 0.6396842566826852,
+      "accuracy": 0.6083866382373845,
+      "precision": 0.3995459704880817,
+      "recall": 0.9411764705882353,
+      "f1": 0.5609561752988048,
+      "business_impact": {
+        "threshold": 0.13,
+        "true_negatives": 504,
+        "false_positives": 529,
+        "false_negatives": 22,
+        "true_positives": 352,
+        "intervention_count": 881,
+        "retention_cost": 176200.0,
+        "gross_value_saved": 704000.0,
+        "missed_churn_value": 44000.0,
+        "net_benefit": 527800.0,
+        "roi_percent": 299.5459704880817
+      },
+      "calibration": {
+        "brier_score": 0.15090976776896428,
+        "n_bins": 10,
+        "fraction_of_positives": [
+          0.0070921985815602835,
+          0.02127659574468085,
+          0.06428571428571428,
+          0.07092198581560284,
+          0.23404255319148937,
+          0.17857142857142858,
+          0.3404255319148936,
+          0.44285714285714284,
+          0.5886524822695035,
+          0.7092198581560284
+        ],
+        "mean_predicted_probability": [
+          0.023580709572326455,
+          0.036227095062800606,
+          0.06029392367381892,
+          0.11329023907755417,
+          0.20453948870435287,
+          0.32681173225697696,
+          0.47157960481755395,
+          0.6034224401980961,
+          0.7405972002465895,
+          0.8613699701638216
+        ]
+      }
+    },
+    "balanced_threshold": {
+      "test_auc": 0.8344135506882503,
+      "average_precision": 0.6396842566826852,
+      "accuracy": 0.7619047619047619,
+      "precision": 0.5384615384615384,
+      "recall": 0.7299465240641712,
+      "f1": 0.619750283768445,
+      "business_impact": {
+        "threshold": 0.4590421591110433,
+        "true_negatives": 799,
+        "false_positives": 234,
+        "false_negatives": 101,
+        "true_positives": 273,
+        "intervention_count": 507,
+        "retention_cost": 101400.0,
+        "gross_value_saved": 546000.0,
+        "missed_churn_value": 202000.0,
+        "net_benefit": 444600.0,
+        "roi_percent": 438.4615384615385
+      },
+      "calibration": {
+        "brier_score": 0.15090976776896428,
+        "n_bins": 10,
+        "fraction_of_positives": [
+          0.0070921985815602835,
+          0.02127659574468085,
+          0.06428571428571428,
+          0.07092198581560284,
+          0.23404255319148937,
+          0.17857142857142858,
+          0.3404255319148936,
+          0.44285714285714284,
+          0.5886524822695035,
+          0.7092198581560284
+        ],
+        "mean_predicted_probability": [
+          0.023580709572326455,
+          0.036227095062800606,
+          0.06029392367381892,
+          0.11329023907755417,
+          0.20453948870435287,
+          0.32681173225697696,
+          0.47157960481755395,
+          0.6034224401980961,
+          0.7405972002465895,
+          0.8613699701638216
+        ]
+      }
+    }
+  },
+  "calibration": {
+    "brier_score": 0.15090976776896428,
+    "n_bins": 10,
+    "fraction_of_positives": [
+      0.0070921985815602835,
+      0.02127659574468085,
+      0.06428571428571428,
+      0.07092198581560284,
+      0.23404255319148937,
+      0.17857142857142858,
+      0.3404255319148936,
+      0.44285714285714284,
+      0.5886524822695035,
+      0.7092198581560284
+    ],
+    "mean_predicted_probability": [
+      0.023580709572326455,
+      0.036227095062800606,
+      0.06029392367381892,
+      0.11329023907755417,
+      0.20453948870435287,
+      0.32681173225697696,
+      0.47157960481755395,
+      0.6034224401980961,
+      0.7405972002465895,
+      0.8613699701638216
+    ]
+  },
+  "baseline": {
+    "strategy": "most_frequent",
+    "predicted_class": 0,
+    "accuracy": 0.7341862117981521,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "feature_importance": [
+    {
+      "feature": "Contract",
+      "importance_mean": 0.07172324003085354,
+      "importance_std": 0.008304800751065227
+    },
+    {
+      "feature": "tenure",
+      "importance_mean": 0.03500447789782109,
+      "importance_std": 0.0030385377681032976
+    },
+    {
+      "feature": "InternetService",
+      "importance_mean": 0.021159231975814173,
+      "importance_std": 0.0010702439312927441
+    },
+    {
+      "feature": "TotalCharges",
+      "importance_mean": 0.010031008795316066,
+      "importance_std": 0.0018308565827599647
+    },
+    {
+      "feature": "OnlineSecurity",
+      "importance_mean": 0.007607249535385785,
+      "importance_std": 0.0021048688405080804
+    },
+    {
+      "feature": "PaperlessBilling",
+      "importance_mean": 0.006394075715298819,
+      "importance_std": 0.0010497998017655718
+    },
+    {
+      "feature": "TechSupport",
+      "importance_mean": 0.006092011740892733,
+      "importance_std": 0.00217602456154058
+    },
+    {
+      "feature": "PaymentMethod",
+      "importance_mean": 0.005005668552733033,
+      "importance_std": 0.001755260476034119
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance_mean": 0.003451863892613316,
+      "importance_std": 0.0011108553031602215
+    },
+    {
+      "feature": "StreamingMovies",
+      "importance_mean": 0.002282951374688813,
+      "importance_std": 0.0012497186601330985
+    },
+    {
+      "feature": "StreamingTV",
+      "importance_mean": 0.0018739872962297622,
+      "importance_std": 0.0008025761199121082
+    },
+    {
+      "feature": "MultipleLines",
+      "importance_mean": 0.0011241335397135454,
+      "importance_std": 0.0007797499671940286
+    },
+    {
+      "feature": "OnlineBackup",
+      "importance_mean": 0.0008404470650356322,
+      "importance_std": 0.00106230751635104
+    },
+    {
+      "feature": "Partner",
+      "importance_mean": 0.0001043117238094915,
+      "importance_std": 0.00019910785899227566
+    },
+    {
+      "feature": "PhoneService",
+      "importance_mean": 3.6237323407850575e-05,
+      "importance_std": 0.0
+    },
+    {
+      "feature": "SeniorCitizen",
+      "importance_mean": 2.6660316507132188e-05,
+      "importance_std": 7.176211287712179e-05
+    },
+    {
+      "feature": "gender",
+      "importance_mean": -0.00019568154640186018,
+      "importance_std": 0.0003921882107412928
+    },
+    {
+      "feature": "Dependents",
+      "importance_mean": -0.0005741027379886577,
+      "importance_std": 0.001627015878920294
+    },
+    {
+      "feature": "DeviceProtection",
+      "importance_mean": -0.0009144747399972397,
+      "importance_std": 0.00025511583055372414
+    }
+  ],
+  "business_assumptions": {
+    "customer_lifetime_value": 2000.0,
+    "retention_program_cost": 200.0,
+    "intervention_success_rate": 1.0
+  },
+  "limitations": [
+    "Business impact is a simulation, not an intervention experiment.",
+    "The dataset is historical and may not represent a current telecom population.",
+    "A probability threshold is a decision rule, not a causal statement."
+  ]
+}

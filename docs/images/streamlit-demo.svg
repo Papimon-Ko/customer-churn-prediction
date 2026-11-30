@@ -1,0 +1,64 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" rx="16" fill="#0E1117"/>
+  <rect x="0" y="0" width="300" height="720" fill="#242631"/>
+  <rect x="24" y="28" width="252" height="664" rx="10" stroke="#555866"/>
+
+  <text x="44" y="68" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="22" font-weight="700">Customer information</text>
+  <text x="44" y="112" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="16" font-weight="700">Basic profile</text>
+
+  <text x="44" y="146" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Gender</text>
+  <rect x="44" y="156" width="204" height="38" rx="7" fill="#0E1117"/>
+  <text x="58" y="180" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">Male</text>
+  <text x="226" y="180" fill="#B9BFCC" font-family="Arial, sans-serif" font-size="13">⌄</text>
+
+  <text x="44" y="224" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Senior citizen</text>
+  <rect x="44" y="234" width="204" height="38" rx="7" fill="#0E1117"/>
+  <text x="58" y="258" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">No</text>
+
+  <text x="44" y="307" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="16" font-weight="700">Services</text>
+  <text x="44" y="339" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Phone service</text>
+  <rect x="44" y="349" width="204" height="38" rx="7" fill="#0E1117"/>
+  <text x="58" y="373" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">Yes</text>
+  <text x="44" y="417" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Internet service</text>
+  <rect x="44" y="427" width="204" height="38" rx="7" fill="#0E1117"/>
+  <text x="58" y="451" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">Fiber optic</text>
+
+  <text x="44" y="505" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="16" font-weight="700">Contract and billing</text>
+  <text x="44" y="537" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Monthly charges ($)</text>
+  <rect x="44" y="547" width="204" height="38" rx="7" fill="#0E1117"/>
+  <text x="58" y="571" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">70.00</text>
+  <rect x="44" y="615" width="204" height="42" rx="8" fill="#FF4B4B"/>
+  <text x="72" y="641" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">Analyze churn risk</text>
+
+  <text x="344" y="78" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="36" font-weight="700">Customer Churn Prediction</text>
+  <text x="344" y="110" fill="#B9BFCC" font-family="Arial, sans-serif" font-size="15">Enter a profile, choose a policy, and review the risk estimate.</text>
+
+  <text x="344" y="170" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="25" font-weight="700">Prediction result</text>
+  <text x="344" y="210" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Model probability</text>
+  <text x="344" y="252" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="34">20.3%</text>
+  <text x="632" y="210" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Campaign threshold</text>
+  <text x="632" y="252" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="34">45.5%</text>
+  <text x="920" y="210" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Automated decision</text>
+  <text x="920" y="252" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="30">Lower risk</text>
+
+  <text x="344" y="290" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">Risk score: 20.3 / 100</text>
+  <rect x="344" y="304" width="790" height="12" rx="6" fill="#2B2E38"/>
+  <rect x="344" y="304" width="160" height="12" rx="6" fill="#2B9BEF"/>
+  <text x="344" y="346" fill="#9CA3AF" font-family="Arial, sans-serif" font-size="13">Selected policy: Balanced demo (F1-focused)</text>
+  <rect x="344" y="370" width="790" height="56" rx="8" fill="#123D2B"/>
+  <text x="364" y="404" fill="#39E58C" font-family="Arial, sans-serif" font-size="14">Lower-risk customer under the selected campaign policy.</text>
+
+  <text x="344" y="480" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="25" font-weight="700">Input summary</text>
+  <rect x="344" y="505" width="790" height="150" rx="8" fill="#151820" stroke="#303540"/>
+  <line x1="344" y1="550" x2="1134" y2="550" stroke="#303540"/>
+  <line x1="344" y1="585" x2="1134" y2="585" stroke="#303540"/>
+  <line x1="344" y1="620" x2="1134" y2="620" stroke="#303540"/>
+  <text x="364" y="534" fill="#AAB2C1" font-family="Arial, sans-serif" font-size="13">Field</text>
+  <text x="520" y="534" fill="#AAB2C1" font-family="Arial, sans-serif" font-size="13">Value</text>
+  <text x="364" y="573" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">gender</text>
+  <text x="520" y="573" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">Male</text>
+  <text x="364" y="608" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">tenure</text>
+  <text x="520" y="608" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">12 months</text>
+  <text x="364" y="643" fill="#D9DCE4" font-family="Arial, sans-serif" font-size="13">contract</text>
+  <text x="520" y="643" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="13">Month-to-month</text>
+</svg>
